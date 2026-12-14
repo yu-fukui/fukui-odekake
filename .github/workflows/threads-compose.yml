@@ -25,8 +25,9 @@ jobs:
   compose:
     # 2026-12-08 代表「B」（福井の API クレジットは今は補充しない。運用部の手書きで回す）：福井だけ、外部 cron からの毎日の起動を飛ばす
     # （失敗の通知を出さないため）。手動の起動（workflow_dispatch）は動く。写し先（石川など）には効かない。
-    # 戻すとき：この if の行と上の2行のコメントを消す
-    if: ${{ github.event_name == 'workflow_dispatch' || github.repository != 'yu-fukui/threads' }}
+    # 戻すとき：この if の行と、上のコメント4行を消す
+    # 2026-12-14 代表：リポジトリ名を yu-fukui/fukui-odekake に変える。変える前後のどちらの名前でも福井と見なす
+    if: ${{ github.event_name == 'workflow_dispatch' || !contains(fromJSON('["yu-fukui/threads","yu-fukui/fukui-odekake"]'), github.repository) }}
     runs-on: ubuntu-latest
     permissions:
       contents: write

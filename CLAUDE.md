@@ -44,7 +44,7 @@
 
 ## Supabase の表の決まり（2026-10-20）
 
-おでかけの受付・仮押さえの表は、エキマエと同じ Supabase（fukui-ekimae）に置いている。マイグレーションは yu-fukui/threads の supabase/migrations/。
+おでかけの受付・仮押さえの表は、エキマエと同じ Supabase（fukui-ekimae）に置いている。マイグレーションは yu-fukui/fukui-odekake の supabase/migrations/。
 
 - **新しい表を作るマイグレーションには、必要な GRANT を同じ中に書く**（Supabase は 2026-10-30 から、public の新しい表に Data API の権限を自動で付けない。db reset・preview branch も同じ）
 - 必要な分だけ：サイトから直接読み書きしない表は anon に何も与えない。書き込みは Edge Function（service_role）。運営が読む表は authenticated に select・update を与え、行は RLS（is_admin）で絞る

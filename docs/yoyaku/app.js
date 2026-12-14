@@ -46,7 +46,7 @@
     if (owner && segment) return `${owner}/${segment}`;
     if (owner) return `${owner}/${owner}.github.io`;
     // 独自ドメイン（odekake.fukui-fukui.com/yoyaku/）で開いたとき
-    return "yu-fukui/threads";
+    return "yu-fukui/fukui-odekake";
   }
 
   function loadSettings() {
