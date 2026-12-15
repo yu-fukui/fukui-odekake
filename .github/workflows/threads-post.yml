@@ -60,8 +60,8 @@ jobs:
           THREADS_TOPIC: "福井"
           THREADS_TOPIC_FROM: "2026-11-24"
           # 2026-12-11 統括：止まっていた投稿を再開したとき、止まっていたあいだの行がまとめて出ないように、
-          # 予約時刻を120分より過ぎた行は出さずに飛ばす（state/posted.json の skipped に残す）。福井だけ（写し先では空になる）
-          THREADS_MAX_LATE_MINUTES: ${{ contains(fromJSON('["yu-fukui/threads","yu-fukui/fukui-odekake"]'), github.repository) && '120' || '' }}
+          # 予約時刻を120分より過ぎた行は出さずに飛ばす（state/posted.json の skipped に残す）。福井と石川（2026-12-15 運用部・石川の依頼で石川にも）
+          THREADS_MAX_LATE_MINUTES: ${{ contains(fromJSON('["yu-fukui/threads","yu-fukui/fukui-odekake","yu-fukui/ishikawa-odekake","yu-fukui/odekake-ishikawa"]'), github.repository) && '120' || '' }}
         run: |
           args="post --limit ${LIMIT:-5}"
           if [ "${DRY_RUN}" = "true" ]; then
