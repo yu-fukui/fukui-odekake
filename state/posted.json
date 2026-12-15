@@ -4885,6 +4885,11 @@
       "post_id": "17999597711845150",
       "posted_at": "2026-12-14T14:01:17.605904+00:00"
     },
+    "p-2026121519-wakahiro": {
+      "permalink": "https://www.threads.com/@fukui._.fukui/post/Dg91XGakaF0",
+      "post_id": "18177204175462165",
+      "posted_at": "2026-12-15T10:39:41.346672+00:00"
+    },
     "p-coupon-1021-18": {
       "permalink": "https://www.threads.com/@fukui._.fukui/post/DewCXOlkdQw",
       "post_id": "18402776779207619",
@@ -5341,6 +5346,11 @@
       "reason": "予約時刻を120分より過ぎた",
       "scheduled_at": "2026-12-15T14:00:00+09:00",
       "skipped_at": "2026-12-15T07:27:27.675447+00:00"
+    },
+    "p-2026121517-ulo": {
+      "reason": "予約時刻を120分より過ぎた",
+      "scheduled_at": "2026-12-15T17:00:00+09:00",
+      "skipped_at": "2026-12-15T10:39:14.855703+00:00"
     }
   },
   "version": 1
