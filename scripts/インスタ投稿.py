@@ -9,6 +9,7 @@
 posts/ig-queue.jsonl の1行：
   {"id": "ig-...", "scheduled_at": "2026-10-23T18:00:00+09:00", "video_url": "https://...mp4", "caption": "..."}
   画像1枚なら video_url の代わりに "image_url": "https://...jpg"
+  別のアカウントに出すときは "account": "yu._.fukui"（下の ほかのアカウント にある名前だけ。2026-12-18）
 
 環境変数: IG_USER_ID・IG_ACCESS_TOKEN（Secrets）、DRY_RUN=true なら出さない
 """
@@ -113,6 +114,30 @@ def 出す(item: dict, uid: str) -> dict:
     return {"media_id": mid, "permalink": link, "posted_at": datetime.now(timezone.utc).isoformat()}
 
 
+# 別のアカウントに出してよいもの（ig-queue の "account" に書く）。ここに無い名前には出さない。
+# 2026-12-18 代表「始める」：note記事の紹介を yu._.fukui に出す（今の鍵で yu._.fukui にも投稿できることを ig-yu-check で確かめた）
+ほかのアカウント = {"yu._.fukui"}
+
+
+def アカウントのID(名前: str) -> str | None:
+    """鍵に投稿の権限がある先から、名前の合うアカウントの ID を探す。"""
+    key = os.environ["IG_ACCESS_TOKEN"]
+    try:
+        d = 呼ぶ("GET", "debug_token", input_token=key).get("data") or {}
+    except RuntimeError:
+        return None
+    for g in d.get("granular_scopes") or []:
+        if g.get("scope") != "instagram_content_publish":
+            continue
+        for t in g.get("target_ids") or []:
+            try:
+                if 呼ぶ("GET", t, fields="username").get("username") == 名前:
+                    return t
+            except RuntimeError:
+                continue
+    return None
+
+
 def main() -> None:
     uid = os.environ.get("IG_USER_ID", "").strip()
     if not uid or not os.environ.get("IG_ACCESS_TOKEN", "").strip():
@@ -125,17 +150,36 @@ def main() -> None:
              if i["id"] not in posted["posted"] and datetime.fromisoformat(i["scheduled_at"]) <= now]
     if not 出すもの:
         return
-    # 鍵が別のアカウント（yu など）につながっていたら出さない（2026-10-17、最初の鍵が yu._.fukui につながっていた）
-    出す先 = (json.loads(Path("region.json").read_text(encoding="utf-8")).get("インスタ") or "").lstrip("@")
-    try:
-        名前 = 呼ぶ("GET", uid, fields="username").get("username")
-    except RuntimeError as e:
-        print(f"::error::Instagram のアカウントを読めません（{e}）")
-        sys.exit(1)
-    if not 出す先 or 名前 != 出す先:
-        print(f"::error::鍵のアカウント（{名前}）が region.json の「インスタ」（{出す先 or '未設定'}）とちがうので、出しません")
-        sys.exit(1)
+    # "account" のあるもの（yu._.fukui など）は、その名前のアカウントにだけ出す。名前が合わなければ出さない
+    宛先 = {}
+    for name in sorted({i["account"] for i in 出すもの if i.get("account")}):
+        if name not in ほかのアカウント:
+            print(f"::warning::{name} は出してよいアカウントに入っていないので、出しません")
+            continue
+        t = アカウントのID(name)
+        if not t:
+            print(f"::warning::鍵で {name} に投稿できないので、出しません")
+            continue
+        宛先[name] = t
+    ふだん = [i for i in 出すもの if not i.get("account")]
+    if ふだん:
+        # 鍵が別のアカウント（yu など）につながっていたら出さない（2026-10-17、最初の鍵が yu._.fukui につながっていた）
+        出す先 = (json.loads(Path("region.json").read_text(encoding="utf-8")).get("インスタ") or "").lstrip("@")
+        try:
+            名前 = 呼ぶ("GET", uid, fields="username").get("username")
+        except RuntimeError as e:
+            print(f"::error::Instagram のアカウントを読めません（{e}）")
+            sys.exit(1)
+        if not 出す先 or 名前 != 出す先:
+            print(f"::error::鍵のアカウント（{名前}）が region.json の「インスタ」（{出す先 or '未設定'}）とちがうので、出しません")
+            sys.exit(1)
     for item in 出すもの:
+        if item.get("account"):
+            if item["account"] not in 宛先:
+                continue
+            item_uid = 宛先[item["account"]]
+        else:
+            item_uid = uid
         if dry:
             print(f"[dry-run] 出しません {item['id']} {item.get('video_url') or item.get('image_url')}")
             continue
@@ -146,12 +190,12 @@ def main() -> None:
             print(f"::warning::{item['id']} は {失敗の数} 回失敗したので、もう試しません（ig-queue の scheduled_at を変えると、また試します）")
             continue
         try:
-            既に = もう出ている(item, uid)
+            既に = もう出ている(item, item_uid)
             if 既に:
                 posted["posted"][item["id"]] = 既に
                 print(f"Instagram にもう出ていました（記録だけ残します）: {item['id']} {既に.get('permalink')}")
                 continue
-            posted["posted"][item["id"]] = 出す(item, uid)
+            posted["posted"][item["id"]] = 出す(item, item_uid)
             print(f"Instagram に出しました: {item['id']} {posted['posted'][item['id']]['permalink']}")
         except RuntimeError as e:
             # Threads の予約投稿の流れ全体を失敗にしない（10分ごとにエラーのメールが届いた）。注記だけ残し、回数を数える
