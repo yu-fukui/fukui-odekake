@@ -48,7 +48,8 @@ jobs:
                   for t in g.get("target_ids") or []:
                       u = names.get(t) or get(t, fields="username").get("username")
                       names[t] = u
-                      print("投稿の権限がある先:", u)
+                      lim = get(f"{t}/content_publishing_limit", fields="quota_usage")
+                      print("投稿の権限がある先:", u, "／投稿枠の読み取り:", "できる" if "error" not in lim else f"できない（{lim['error']}）")
           print("権限:", ", ".join(sorted(dbg.get("scopes") or [])))
           print("yu._.fukui に届くか:", "届く" if "yu._.fukui" in names.values() else "届かない")
           PY
