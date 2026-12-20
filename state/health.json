@@ -1,10 +1,10 @@
 {
   "リポジトリ": "yu-fukui/fukui-odekake",
-  "作成時刻": "2026-12-19 20:01 JST",
-  "今日": "2026-12-19",
+  "作成時刻": "2026-12-20 20:00 JST",
+  "今日": "2026-12-20",
   "状態": "要確認",
   "明日のキュー": {
-    "対象日": "2026-12-20",
+    "対象日": "2026-12-21",
     "本数": 0,
     "予定本数": 10,
     "足りない": 10,
@@ -19,15 +19,15 @@
       "ファイル": "access.yml",
       "有効": true,
       "最後の実行": {
-        "時刻": "2026-12-19 10:37 JST",
+        "時刻": "2026-12-20 10:23 JST",
         "結果": "success",
         "きっかけ": "schedule",
-        "URL": "https://github.com/yu-fukui/fukui-odekake/actions/runs/50426386937"
+        "URL": "https://github.com/yu-fukui/fukui-odekake/actions/runs/50564602483"
       },
-      "最後の成功": "2026-12-19 10:37 JST",
+      "最後の成功": "2026-12-20 10:23 JST",
       "今日走ったか": true,
       "24時間の実行": 2,
-      "24時間の失敗": 1,
+      "24時間の失敗": 0,
       "最後の失敗": {
         "時刻": "2026-12-19 07:40 JST",
         "URL": "https://github.com/yu-fukui/fukui-odekake/actions/runs/50403581749"
@@ -39,12 +39,12 @@
       "ファイル": "affiliate-check.yml",
       "有効": true,
       "最後の実行": {
-        "時刻": "2026-12-19 01:27 JST",
+        "時刻": "2026-12-20 00:33 JST",
         "結果": "success",
         "きっかけ": "schedule",
-        "URL": "https://github.com/yu-fukui/fukui-odekake/actions/runs/50338126977"
+        "URL": "https://github.com/yu-fukui/fukui-odekake/actions/runs/50505522364"
       },
-      "最後の成功": "2026-12-19 01:27 JST",
+      "最後の成功": "2026-12-20 00:33 JST",
       "今日走ったか": true,
       "24時間の実行": 1,
       "24時間の失敗": 0,
@@ -108,12 +108,12 @@
       "ファイル": "budget-check.yml",
       "有効": true,
       "最後の実行": {
-        "時刻": "2026-12-19 02:47 JST",
+        "時刻": "2026-12-20 02:13 JST",
         "結果": "success",
         "きっかけ": "schedule",
-        "URL": "https://github.com/yu-fukui/fukui-odekake/actions/runs/50353207714"
+        "URL": "https://github.com/yu-fukui/fukui-odekake/actions/runs/50515870976"
       },
-      "最後の成功": "2026-12-19 02:47 JST",
+      "最後の成功": "2026-12-20 02:13 JST",
       "今日走ったか": true,
       "24時間の実行": 1,
       "24時間の失敗": 0,
@@ -153,14 +153,14 @@
       "ファイル": "health-snapshot.yml",
       "有効": true,
       "最後の実行": {
-        "時刻": "2026-12-19 20:00 JST",
+        "時刻": "2026-12-20 20:00 JST",
         "結果": "in_progress",
         "きっかけ": "workflow_run",
-        "URL": "https://github.com/yu-fukui/fukui-odekake/actions/runs/50479261744"
+        "URL": "https://github.com/yu-fukui/fukui-odekake/actions/runs/50616518854"
       },
-      "最後の成功": "2026-12-18 20:00 JST",
+      "最後の成功": "2026-12-19 20:00 JST",
       "今日走ったか": true,
-      "24時間の実行": 1,
+      "24時間の実行": 2,
       "24時間の失敗": 0,
       "判定": "実行中"
     },
@@ -217,12 +217,12 @@
       "ファイル": "neta-collect.yml",
       "有効": true,
       "最後の実行": {
-        "時刻": "2026-12-19 07:00 JST",
+        "時刻": "2026-12-20 07:00 JST",
         "結果": "success",
         "きっかけ": "repository_dispatch",
-        "URL": "https://github.com/yu-fukui/fukui-odekake/actions/runs/50397334252"
+        "URL": "https://github.com/yu-fukui/fukui-odekake/actions/runs/50545119824"
       },
-      "最後の成功": "2026-12-19 07:00 JST",
+      "最後の成功": "2026-12-20 07:00 JST",
       "今日走ったか": true,
       "24時間の実行": 1,
       "24時間の失敗": 0,
@@ -237,12 +237,28 @@
       "ファイル": "odekake.yml",
       "有効": true,
       "最後の実行": {
-        "時刻": "2026-12-19 04:40 JST",
+        "時刻": "2026-12-20 04:03 JST",
         "結果": "success",
         "きっかけ": "schedule",
-        "URL": "https://github.com/yu-fukui/fukui-odekake/actions/runs/50373875873"
+        "URL": "https://github.com/yu-fukui/fukui-odekake/actions/runs/50527362369"
       },
-      "最後の成功": "2026-12-19 04:40 JST",
+      "最後の成功": "2026-12-20 04:03 JST",
+      "今日走ったか": true,
+      "24時間の実行": 1,
+      "24時間の失敗": 0,
+      "判定": "成功"
+    },
+    {
+      "名前": "投稿の数字を取る",
+      "ファイル": "post-insights.yml",
+      "有効": true,
+      "最後の実行": {
+        "時刻": "2026-12-20 09:53 JST",
+        "結果": "success",
+        "きっかけ": "workflow_dispatch",
+        "URL": "https://github.com/yu-fukui/fukui-odekake/actions/runs/50561807927"
+      },
+      "最後の成功": "2026-12-20 09:53 JST",
       "今日走ったか": true,
       "24時間の実行": 1,
       "24時間の失敗": 0,
@@ -269,12 +285,12 @@
       "ファイル": "replies-read.yml",
       "有効": true,
       "最後の実行": {
-        "時刻": "2026-12-19 05:53 JST",
+        "時刻": "2026-12-20 05:53 JST",
         "結果": "success",
         "きっかけ": "workflow_dispatch",
-        "URL": "https://github.com/yu-fukui/fukui-odekake/actions/runs/50386133817"
+        "URL": "https://github.com/yu-fukui/fukui-odekake/actions/runs/50538396333"
       },
-      "最後の成功": "2026-12-19 05:53 JST",
+      "最後の成功": "2026-12-20 05:53 JST",
       "今日走ったか": true,
       "24時間の実行": 1,
       "24時間の失敗": 0,
@@ -325,12 +341,12 @@
       "ファイル": "status-numbers.yml",
       "有効": true,
       "最後の実行": {
-        "時刻": "2026-12-19 10:42 JST",
+        "時刻": "2026-12-20 10:27 JST",
         "結果": "success",
         "きっかけ": "schedule",
-        "URL": "https://github.com/yu-fukui/fukui-odekake/actions/runs/50426946408"
+        "URL": "https://github.com/yu-fukui/fukui-odekake/actions/runs/50564976740"
       },
-      "最後の成功": "2026-12-19 10:42 JST",
+      "最後の成功": "2026-12-20 10:27 JST",
       "今日走ったか": true,
       "24時間の実行": 2,
       "24時間の失敗": 0,
@@ -345,14 +361,14 @@
       "ファイル": "test.yml",
       "有効": true,
       "最後の実行": {
-        "時刻": "2026-12-19 05:56 JST",
+        "時刻": "2026-12-20 09:53 JST",
         "結果": "success",
         "きっかけ": "push",
-        "URL": "https://github.com/yu-fukui/fukui-odekake/actions/runs/50386715805"
+        "URL": "https://github.com/yu-fukui/fukui-odekake/actions/runs/50561801361"
       },
-      "最後の成功": "2026-12-19 05:56 JST",
+      "最後の成功": "2026-12-20 09:53 JST",
       "今日走ったか": true,
-      "24時間の実行": 5,
+      "24時間の実行": 3,
       "24時間の失敗": 0,
       "判定": "成功"
     },
@@ -377,10 +393,10 @@
       "ファイル": "threads-compose.yml",
       "有効": true,
       "最後の実行": {
-        "時刻": "2026-12-19 20:00 JST",
+        "時刻": "2026-12-20 20:00 JST",
         "結果": "skipped",
         "きっかけ": "repository_dispatch",
-        "URL": "https://github.com/yu-fukui/fukui-odekake/actions/runs/50479232886"
+        "URL": "https://github.com/yu-fukui/fukui-odekake/actions/runs/50616513673"
       },
       "最後の成功": "2026-12-02 20:00 JST",
       "今日走ったか": true,
@@ -397,12 +413,12 @@
       "ファイル": "threads-post.yml",
       "有効": true,
       "最後の実行": {
-        "時刻": "2026-12-19 20:00 JST",
+        "時刻": "2026-12-20 20:00 JST",
         "結果": "success",
         "きっかけ": "repository_dispatch",
-        "URL": "https://github.com/yu-fukui/fukui-odekake/actions/runs/50479231097"
+        "URL": "https://github.com/yu-fukui/fukui-odekake/actions/runs/50616514648"
       },
-      "最後の成功": "2026-12-19 20:00 JST",
+      "最後の成功": "2026-12-20 20:00 JST",
       "今日走ったか": true,
       "24時間の実行": 100,
       "24時間の失敗": 0,
@@ -429,12 +445,12 @@
       "ファイル": "threads-review.yml",
       "有効": true,
       "最後の実行": {
-        "時刻": "2026-12-19 19:15 JST",
+        "時刻": "2026-12-20 19:15 JST",
         "結果": "success",
         "きっかけ": "repository_dispatch",
-        "URL": "https://github.com/yu-fukui/fukui-odekake/actions/runs/50475128011"
+        "URL": "https://github.com/yu-fukui/fukui-odekake/actions/runs/50612175941"
       },
-      "最後の成功": "2026-12-19 19:15 JST",
+      "最後の成功": "2026-12-20 19:15 JST",
       "今日走ったか": true,
       "24時間の実行": 1,
       "24時間の失敗": 0,
@@ -449,14 +465,14 @@
       "ファイル": "pages-build-deployment",
       "有効": true,
       "最後の実行": {
-        "時刻": "2026-12-19 19:15 JST",
+        "時刻": "2026-12-20 19:16 JST",
         "結果": "success",
         "きっかけ": "dynamic",
-        "URL": "https://github.com/yu-fukui/fukui-odekake/actions/runs/50475177156"
+        "URL": "https://github.com/yu-fukui/fukui-odekake/actions/runs/50612249296"
       },
-      "最後の成功": "2026-12-19 19:15 JST",
+      "最後の成功": "2026-12-20 19:16 JST",
       "今日走ったか": true,
-      "24時間の実行": 19,
+      "24時間の実行": 15,
       "24時間の失敗": 0,
       "判定": "成功"
     }
