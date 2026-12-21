@@ -6,8 +6,8 @@
    "city": "福井市",
    "area": "福井市",
    "region": "嶺北",
-   "rating": 4.34,
-   "reviews": 4718,
+   "rating": 4.35,
+   "reviews": 4738,
    "price": 4500,
    "kind": null,
    "pick": false,
@@ -20,7 +20,7 @@
    ],
    "url": "https://a.r10.to/hgO14o",
    "image": "https://trvimg.r10s.jp/share/HOTEL/168/168.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   {
    "id": 2128,
@@ -29,7 +29,7 @@
    "area": "福井市",
    "region": "嶺北",
    "rating": 3.92,
-   "reviews": 5808,
+   "reviews": 5825,
    "price": 4500,
    "kind": null,
    "pick": false,
@@ -43,7 +43,7 @@
    ],
    "url": "https://a.r10.to/h5zZS0",
    "image": "https://trvimg.r10s.jp/share/HOTEL/2128/2128.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   {
    "id": 151361,
@@ -52,7 +52,7 @@
    "area": "福井市",
    "region": "嶺北",
    "rating": 4.29,
-   "reviews": 2151,
+   "reviews": 2163,
    "price": 4797,
    "kind": null,
    "pick": false,
@@ -65,7 +65,7 @@
    ],
    "url": "https://a.r10.to/hPvnsp",
    "image": "https://trvimg.r10s.jp/share/HOTEL/151361/151361.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   {
    "id": 172494,
@@ -74,8 +74,8 @@
    "area": "福井市",
    "region": "嶺北",
    "rating": 4.42,
-   "reviews": 1695,
-   "price": 5000,
+   "reviews": 1711,
+   "price": 5750,
    "kind": null,
    "pick": false,
    "text": "最上階９Ｆには天然温泉用男女別大浴場完備",
@@ -88,7 +88,7 @@
    ],
    "url": "https://a.r10.to/hPMbtt",
    "image": "https://trvimg.r10s.jp/share/HOTEL/172494/172494.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   {
    "id": 181073,
@@ -97,8 +97,8 @@
    "area": "福井市",
    "region": "嶺北",
    "rating": 4.09,
-   "reviews": 2342,
-   "price": 4600,
+   "reviews": 2360,
+   "price": 4700,
    "kind": null,
    "pick": false,
    "text": "福井エリア売上NO.1 ローストビーフや福井のソウルフード等、朝が楽しみになるビュッフェが自慢",
@@ -107,7 +107,7 @@
    ],
    "url": "https://hb.afl.rakuten.co.jp/hgc/57d349d5.b23354d5.57d349d6.03cbb5c1/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fif%2FuPw0Q%2F%3Ff_no%3D181073",
    "image": "https://trvimg.r10s.jp/share/HOTEL/181073/181073.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   {
    "id": 52099,
@@ -115,8 +115,8 @@
    "city": "福井市",
    "area": "福井市",
    "region": "嶺北",
-   "rating": 3.64,
-   "reviews": 5898,
+   "rating": 3.63,
+   "reviews": 5906,
    "price": 3650,
    "kind": null,
    "pick": false,
@@ -126,7 +126,7 @@
    ],
    "url": "https://a.r10.to/hFabqw",
    "image": "https://trvimg.r10s.jp/share/HOTEL/52099/52099.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   {
    "id": 15909,
@@ -135,7 +135,7 @@
    "area": "鯖江",
    "region": "嶺北",
    "rating": 3.94,
-   "reviews": 2756,
+   "reviews": 2767,
    "price": 4900,
    "kind": null,
    "pick": false,
@@ -143,7 +143,7 @@
    "features": [],
    "url": "https://a.r10.to/hgo9xp",
    "image": "https://trvimg.r10s.jp/share/HOTEL/15909/15909.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   {
    "id": 196431,
@@ -152,8 +152,8 @@
    "area": "敦賀",
    "region": "嶺南",
    "rating": 4.55,
-   "reviews": 931,
-   "price": 5250,
+   "reviews": 945,
+   "price": 6037,
    "kind": null,
    "pick": false,
    "text": "天然温泉大浴場に高温サウナ＆水風呂も完備",
@@ -166,7 +166,7 @@
    ],
    "url": "https://a.r10.to/hPcLZz",
    "image": "https://trvimg.r10s.jp/share/HOTEL/196431/196431.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   {
    "id": 128494,
@@ -174,8 +174,8 @@
    "city": "敦賀市",
    "area": "敦賀",
    "region": "嶺南",
-   "rating": 4.2,
-   "reviews": 1641,
+   "rating": 4.21,
+   "reviews": 1650,
    "price": 4000,
    "kind": null,
    "pick": false,
@@ -187,7 +187,7 @@
    ],
    "url": "https://a.r10.to/h5H4rd",
    "image": "https://trvimg.r10s.jp/share/HOTEL/128494/128494.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   {
    "id": 177929,
@@ -196,7 +196,7 @@
    "area": "越前市",
    "region": "嶺北",
    "rating": 4.37,
-   "reviews": 1224,
+   "reviews": 1232,
    "price": 4050,
    "kind": null,
    "pick": false,
@@ -208,7 +208,7 @@
    ],
    "url": "https://a.r10.to/hPLAkC",
    "image": "https://trvimg.r10s.jp/share/HOTEL/177929/177929.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   {
    "id": 184200,
@@ -216,8 +216,8 @@
    "city": "敦賀市",
    "area": "敦賀",
    "region": "嶺南",
-   "rating": 4.45,
-   "reviews": 1069,
+   "rating": 4.44,
+   "reviews": 1072,
    "price": 5670,
    "kind": null,
    "pick": false,
@@ -225,7 +225,7 @@
    "features": [],
    "url": "https://a.r10.to/h5Td3i",
    "image": "https://trvimg.r10s.jp/share/HOTEL/184200/184200.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   {
    "id": 7142,
@@ -234,8 +234,8 @@
    "area": "福井市",
    "region": "嶺北",
    "rating": 4.06,
-   "reviews": 1961,
-   "price": 4350,
+   "reviews": 1972,
+   "price": 4425,
    "kind": null,
    "pick": false,
    "text": "福井有数の繁華街「片町」まで徒歩0分",
@@ -246,7 +246,7 @@
    ],
    "url": "https://hb.afl.rakuten.co.jp/hgc/57d349d5.b23354d5.57d349d6.03cbb5c1/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fif%2FuPw0Q%2F%3Ff_no%3D7142",
    "image": "https://trvimg.r10s.jp/share/HOTEL/7142/7142.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   {
    "id": 70274,
@@ -254,8 +254,8 @@
    "city": "敦賀市",
    "area": "敦賀",
    "region": "嶺南",
-   "rating": 4,
-   "reviews": 1703,
+   "rating": 4.01,
+   "reviews": 1708,
    "price": 5300,
    "kind": null,
    "pick": false,
@@ -266,7 +266,7 @@
    ],
    "url": "https://a.r10.to/hPZJyF",
    "image": "https://trvimg.r10s.jp/share/HOTEL/70274/70274.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   {
    "id": 687,
@@ -275,7 +275,7 @@
    "area": "小浜",
    "region": "嶺南",
    "rating": 3.92,
-   "reviews": 1876,
+   "reviews": 1881,
    "price": 6930,
    "kind": null,
    "pick": false,
@@ -288,7 +288,7 @@
    ],
    "url": "https://a.r10.to/hP19W5",
    "image": "https://trvimg.r10s.jp/share/HOTEL/687/687.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   {
    "id": 108201,
@@ -297,7 +297,7 @@
    "area": "おおい",
    "region": "嶺南",
    "rating": 4.54,
-   "reviews": 617,
+   "reviews": 620,
    "price": 7200,
    "kind": null,
    "pick": false,
@@ -305,26 +305,7 @@
    "features": [],
    "url": "https://a.r10.to/h5i5Lk",
    "image": "https://trvimg.r10s.jp/share/HOTEL/108201/108201.jpg",
-   "checked": "2026-12-14"
-  },
-  {
-   "id": 5691,
-   "name": "鯖江第一ホテル",
-   "city": "鯖江市",
-   "area": "鯖江",
-   "region": "嶺北",
-   "rating": 4.11,
-   "reviews": 1181,
-   "price": 5050,
-   "kind": null,
-   "pick": false,
-   "text": "国道8号線沿い鯖江IC車で2分！鯖江駅より徒歩5分",
-   "features": [
-    "大浴場"
-   ],
-   "url": "https://a.r10.to/hgFd9R",
-   "image": "https://trvimg.r10s.jp/share/HOTEL/5691/5691.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   {
    "id": 15887,
@@ -333,7 +314,7 @@
    "area": "敦賀",
    "region": "嶺南",
    "rating": 3.8,
-   "reviews": 2101,
+   "reviews": 2111,
    "price": 4900,
    "kind": null,
    "pick": false,
@@ -343,7 +324,26 @@
    ],
    "url": "https://hb.afl.rakuten.co.jp/hgc/57d349d5.b23354d5.57d349d6.03cbb5c1/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fif%2FuPw0Q%2F%3Ff_no%3D15887",
    "image": "https://trvimg.r10s.jp/share/HOTEL/15887/15887.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
+  },
+  {
+   "id": 5691,
+   "name": "鯖江第一ホテル",
+   "city": "鯖江市",
+   "area": "鯖江",
+   "region": "嶺北",
+   "rating": 4.1,
+   "reviews": 1183,
+   "price": 5050,
+   "kind": null,
+   "pick": false,
+   "text": "国道8号線沿い鯖江IC車で2分！鯖江駅より徒歩5分",
+   "features": [
+    "大浴場"
+   ],
+   "url": "https://a.r10.to/hgFd9R",
+   "image": "https://trvimg.r10s.jp/share/HOTEL/5691/5691.jpg",
+   "checked": "2026-12-21"
   },
   {
    "id": 108768,
@@ -352,7 +352,7 @@
    "area": "あわら・三国",
    "region": "嶺北",
    "rating": 3.97,
-   "reviews": 1457,
+   "reviews": 1462,
    "price": 8700,
    "kind": null,
    "pick": false,
@@ -367,7 +367,7 @@
    ],
    "url": "https://a.r10.to/hPp7zi",
    "image": "https://trvimg.r10s.jp/share/HOTEL/108768/108768.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   {
    "id": 184587,
@@ -376,7 +376,7 @@
    "area": "あわら・三国",
    "region": "嶺北",
    "rating": 4.34,
-   "reviews": 713,
+   "reviews": 719,
    "price": 7500,
    "kind": null,
    "pick": false,
@@ -388,7 +388,7 @@
    ],
    "url": "https://a.r10.to/hPBDIf",
    "image": "https://trvimg.r10s.jp/share/HOTEL/184587/184587.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   {
    "id": 9512,
@@ -396,8 +396,8 @@
    "city": "鯖江市",
    "area": "鯖江",
    "region": "嶺北",
-   "rating": 4.01,
-   "reviews": 1062,
+   "rating": 3.99,
+   "reviews": 1070,
    "price": 5700,
    "kind": null,
    "pick": false,
@@ -408,7 +408,7 @@
    ],
    "url": "https://a.r10.to/hgeaHo",
    "image": "https://trvimg.r10s.jp/share/HOTEL/9512/9512.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   {
    "id": 6113,
@@ -417,7 +417,7 @@
    "area": "越前市",
    "region": "嶺北",
    "rating": 3.99,
-   "reviews": 1000,
+   "reviews": 1006,
    "price": 3790,
    "kind": null,
    "pick": false,
@@ -429,26 +429,7 @@
    ],
    "url": "https://a.r10.to/hRmraX",
    "image": "https://trvimg.r10s.jp/share/HOTEL/6113/6113.jpg",
-   "checked": "2026-12-14"
-  },
-  {
-   "id": 15896,
-   "name": "ホテルアルファーワン敦賀",
-   "city": "敦賀市",
-   "area": "敦賀",
-   "region": "嶺南",
-   "rating": 3.78,
-   "reviews": 1433,
-   "price": 4900,
-   "kind": null,
-   "pick": false,
-   "text": "福井県産あきさかりとおろし蕎麦など郷土料理のご朝食・各階電子レンジ・MEGAドン・キホーテ目の前",
-   "features": [
-    "朝食バイキング"
-   ],
-   "url": "https://hb.afl.rakuten.co.jp/hgc/57d349d5.b23354d5.57d349d6.03cbb5c1/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fif%2FuPw0Q%2F%3Ff_no%3D15896",
-   "image": "https://trvimg.r10s.jp/share/HOTEL/15896/15896.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   {
    "id": 184069,
@@ -456,8 +437,8 @@
    "city": "勝山市",
    "area": "勝山",
    "region": "嶺北",
-   "rating": 4.23,
-   "reviews": 643,
+   "rating": 4.24,
+   "reviews": 652,
    "price": 4500,
    "kind": null,
    "pick": false,
@@ -470,7 +451,43 @@
    ],
    "url": "https://a.r10.to/hP2G7U",
    "image": "https://trvimg.r10s.jp/share/HOTEL/184069/184069.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
+  },
+  {
+   "id": 15896,
+   "name": "ホテルアルファーワン敦賀",
+   "city": "敦賀市",
+   "area": "敦賀",
+   "region": "嶺南",
+   "rating": 3.77,
+   "reviews": 1437,
+   "price": 5500,
+   "kind": null,
+   "pick": false,
+   "text": "福井県産あきさかりとおろし蕎麦など郷土料理のご朝食・各階電子レンジ・MEGAドン・キホーテ目の前",
+   "features": [
+    "朝食バイキング"
+   ],
+   "url": "https://hb.afl.rakuten.co.jp/hgc/57d349d5.b23354d5.57d349d6.03cbb5c1/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fif%2FuPw0Q%2F%3Ff_no%3D15896",
+   "image": "https://trvimg.r10s.jp/share/HOTEL/15896/15896.jpg",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": 108381,
+   "name": "東横INN敦賀駅前",
+   "city": "敦賀市",
+   "area": "敦賀",
+   "region": "嶺南",
+   "rating": 4.08,
+   "reviews": 819,
+   "price": 5029,
+   "kind": null,
+   "pick": false,
+   "text": "JR 敦賀駅から徒歩２分で朝食・小学生以下添い寝無料のホテル",
+   "features": [],
+   "url": "https://hb.afl.rakuten.co.jp/hgc/57d349d5.b23354d5.57d349d6.03cbb5c1/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fif%2FuPw0Q%2F%3Ff_no%3D108381",
+   "image": "https://trvimg.r10s.jp/share/HOTEL/108381/108381.jpg",
+   "checked": "2026-12-21"
   },
   {
    "id": 4898,
@@ -479,7 +496,7 @@
    "area": "あわら・三国",
    "region": "嶺北",
    "rating": 4.14,
-   "reviews": 721,
+   "reviews": 726,
    "price": 7000,
    "kind": null,
    "pick": false,
@@ -493,28 +510,7 @@
    ],
    "url": "https://a.r10.to/hP92Gb",
    "image": "https://trvimg.r10s.jp/share/HOTEL/4898/4898.jpg",
-   "checked": "2026-12-14"
-  },
-  {
-   "id": 72765,
-   "name": "ビジネスホテル クォーレ",
-   "city": "敦賀市",
-   "area": "敦賀",
-   "region": "嶺南",
-   "rating": 4.06,
-   "reviews": 796,
-   "price": 6650,
-   "kind": null,
-   "pick": false,
-   "text": "屋上ジャグジーをはじめ、心地よい空間をご用意して、皆様のお越しを心よりお待ち致しております",
-   "features": [
-    "露天風呂",
-    "サウナ",
-    "大浴場"
-   ],
-   "url": "https://a.r10.to/hYVQTT",
-   "image": "https://trvimg.r10s.jp/share/HOTEL/72765/72765.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   {
    "id": 168327,
@@ -522,8 +518,8 @@
    "city": "鯖江市",
    "area": "鯖江",
    "region": "嶺北",
-   "rating": 4.61,
-   "reviews": 339,
+   "rating": 4.6,
+   "reviews": 340,
    "price": 4250,
    "kind": null,
    "pick": false,
@@ -531,7 +527,7 @@
    "features": [],
    "url": "https://a.r10.to/h8oQCB",
    "image": "https://trvimg.r10s.jp/share/HOTEL/168327/168327.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   {
    "id": 50199,
@@ -539,8 +535,8 @@
    "city": "坂井市",
    "area": "あわら・三国",
    "region": "嶺北",
-   "rating": 4.31,
-   "reviews": 475,
+   "rating": 4.32,
+   "reviews": 476,
    "price": 22500,
    "kind": null,
    "pick": false,
@@ -552,7 +548,7 @@
    ],
    "url": "https://a.r10.to/hPcziS",
    "image": "https://trvimg.r10s.jp/share/HOTEL/50199/50199.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   {
    "id": 14400,
@@ -560,8 +556,8 @@
    "city": "坂井市",
    "area": "あわら・三国",
    "region": "嶺北",
-   "rating": 4.48,
-   "reviews": 371,
+   "rating": 4.46,
+   "reviews": 372,
    "price": 26000,
    "kind": null,
    "pick": false,
@@ -571,7 +567,27 @@
    ],
    "url": "https://a.r10.to/hF40RW",
    "image": "https://trvimg.r10s.jp/share/HOTEL/14400/14400.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
+  },
+  {
+   "id": 196681,
+   "name": "ABホテル越前武生",
+   "city": "越前市",
+   "area": "越前市",
+   "region": "嶺北",
+   "rating": 4.1,
+   "reviews": 592,
+   "price": 2800,
+   "kind": null,
+   "pick": false,
+   "text": "２０２５年９月オープン！北陸自動車道「武生ＩＣ」よりお車で約３分",
+   "features": [
+    "大浴場",
+    "朝食バイキング"
+   ],
+   "url": "https://a.r10.to/hYaKgm",
+   "image": "https://trvimg.r10s.jp/share/HOTEL/196681/196681.jpg",
+   "checked": "2026-12-21"
   },
   {
    "id": 9165,
@@ -588,27 +604,7 @@
    "features": [],
    "url": "https://a.r10.to/hkxP45",
    "image": "https://trvimg.r10s.jp/share/HOTEL/9165/9165.jpg",
-   "checked": "2026-12-14"
-  },
-  {
-   "id": 196681,
-   "name": "ABホテル越前武生",
-   "city": "越前市",
-   "area": "越前市",
-   "region": "嶺北",
-   "rating": 4.09,
-   "reviews": 587,
-   "price": 2800,
-   "kind": null,
-   "pick": false,
-   "text": "２０２５年９月オープン！北陸自動車道「武生ＩＣ」よりお車で約３分",
-   "features": [
-    "大浴場",
-    "朝食バイキング"
-   ],
-   "url": "https://a.r10.to/hYaKgm",
-   "image": "https://trvimg.r10s.jp/share/HOTEL/196681/196681.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   {
    "id": 172959,
@@ -617,7 +613,7 @@
    "area": "越前市",
    "region": "嶺北",
    "rating": 4.22,
-   "reviews": 469,
+   "reviews": 475,
    "price": 5925,
    "kind": null,
    "pick": false,
@@ -628,7 +624,7 @@
    ],
    "url": "https://a.r10.to/hYEKH8",
    "image": "https://trvimg.r10s.jp/share/HOTEL/172959/172959.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   {
    "id": 19865,
@@ -636,7 +632,7 @@
    "city": "越前町",
    "area": "越前海岸",
    "region": "嶺北",
-   "rating": 4.38,
+   "rating": 4.39,
    "reviews": 356,
    "price": 44000,
    "kind": null,
@@ -647,7 +643,7 @@
    ],
    "url": "https://a.r10.to/hg7X7r",
    "image": "https://trvimg.r10s.jp/share/HOTEL/19865/19865.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   {
    "id": 158744,
@@ -655,8 +651,8 @@
    "city": "鯖江市",
    "area": "鯖江",
    "region": "嶺北",
-   "rating": 4.08,
-   "reviews": 537,
+   "rating": 4.07,
+   "reviews": 541,
    "price": 5450,
    "kind": null,
    "pick": false,
@@ -666,7 +662,7 @@
    ],
    "url": "https://a.r10.to/hPkKUw",
    "image": "https://trvimg.r10s.jp/share/HOTEL/158744/158744.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   {
    "id": 20109,
@@ -674,8 +670,8 @@
    "city": "小浜市",
    "area": "小浜",
    "region": "嶺南",
-   "rating": 4.28,
-   "reviews": 378,
+   "rating": 4.29,
+   "reviews": 379,
    "price": 5500,
    "kind": null,
    "pick": false,
@@ -685,7 +681,7 @@
    ],
    "url": "https://hb.afl.rakuten.co.jp/hgc/57d349d5.b23354d5.57d349d6.03cbb5c1/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fif%2FuPw0Q%2F%3Ff_no%3D20109",
    "image": "https://trvimg.r10s.jp/share/HOTEL/20109/20109.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   {
    "id": 177579,
@@ -693,9 +689,9 @@
    "city": "坂井市",
    "area": "あわら・三国",
    "region": "嶺北",
-   "rating": 4.74,
+   "rating": 4.75,
    "reviews": 196,
-   "price": 10340,
+   "price": 9240,
    "kind": null,
    "pick": false,
    "text": "只今、貸し切り露天風呂24時間無料にてご利用なれます",
@@ -705,7 +701,7 @@
    ],
    "url": "https://hb.afl.rakuten.co.jp/hgc/57d349d5.b23354d5.57d349d6.03cbb5c1/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fif%2FuPw0Q%2F%3Ff_no%3D177579",
    "image": "https://trvimg.r10s.jp/share/HOTEL/177579/177579.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   {
    "id": 32000,
@@ -722,7 +718,7 @@
    "features": [],
    "url": "https://a.r10.to/hYOmSN",
    "image": "https://trvimg.r10s.jp/share/HOTEL/32000/32000.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   {
    "id": 32238,
@@ -741,7 +737,7 @@
    ],
    "url": "https://hb.afl.rakuten.co.jp/hgc/57d349d5.b23354d5.57d349d6.03cbb5c1/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fif%2FuPw0Q%2F%3Ff_no%3D32238",
    "image": "https://trvimg.r10s.jp/share/HOTEL/32238/32238.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   {
    "id": 187983,
@@ -749,8 +745,8 @@
    "city": "高浜町",
    "area": "高浜",
    "region": "嶺南",
-   "rating": 4.32,
-   "reviews": 213,
+   "rating": 4.33,
+   "reviews": 215,
    "price": 7050,
    "kind": null,
    "pick": false,
@@ -761,7 +757,7 @@
    ],
    "url": "https://hb.afl.rakuten.co.jp/hgc/57d349d5.b23354d5.57d349d6.03cbb5c1/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fif%2FuPw0Q%2F%3Ff_no%3D187983",
    "image": "https://trvimg.r10s.jp/share/HOTEL/187983/187983.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   {
    "id": 138100,
@@ -769,7 +765,7 @@
    "city": "勝山市",
    "area": "勝山",
    "region": "嶺北",
-   "rating": 4.47,
+   "rating": 4.46,
    "reviews": 160,
    "price": 8800,
    "kind": null,
@@ -778,7 +774,7 @@
    "features": [],
    "url": "https://hb.afl.rakuten.co.jp/hgc/57d349d5.b23354d5.57d349d6.03cbb5c1/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fif%2FuPw0Q%2F%3Ff_no%3D138100",
    "image": "https://trvimg.r10s.jp/share/HOTEL/138100/138100.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   {
    "id": 189063,
@@ -795,7 +791,7 @@
    "features": [],
    "url": "https://hb.afl.rakuten.co.jp/hgc/57d349d5.b23354d5.57d349d6.03cbb5c1/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fif%2FuPw0Q%2F%3Ff_no%3D189063",
    "image": "https://trvimg.r10s.jp/share/HOTEL/189063/189063.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   {
    "id": 13898,
@@ -803,8 +799,8 @@
    "city": "小浜市",
    "area": "小浜",
    "region": "嶺南",
-   "rating": 4.33,
-   "reviews": 161,
+   "rating": 4.31,
+   "reviews": 164,
    "price": 10450,
    "kind": null,
    "pick": false,
@@ -814,7 +810,7 @@
    ],
    "url": "https://hb.afl.rakuten.co.jp/hgc/57d349d5.b23354d5.57d349d6.03cbb5c1/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fif%2FuPw0Q%2F%3Ff_no%3D13898",
    "image": "https://trvimg.r10s.jp/share/HOTEL/13898/13898.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   {
    "id": 14137,
@@ -831,7 +827,7 @@
    "features": [],
    "url": "https://hb.afl.rakuten.co.jp/hgc/57d349d5.b23354d5.57d349d6.03cbb5c1/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fif%2FuPw0Q%2F%3Ff_no%3D14137",
    "image": "https://trvimg.r10s.jp/share/HOTEL/14137/14137.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   {
    "id": 11118,
@@ -841,14 +837,53 @@
    "region": "嶺北",
    "rating": 3.94,
    "reviews": 242,
-   "price": 4554,
+   "price": 4048,
    "kind": null,
    "pick": false,
    "text": "鯖江ＩＣから車で30秒のアットホームなビジネスホテル、おふくろの味が好評のお食事もぜひ",
    "features": [],
    "url": "https://hb.afl.rakuten.co.jp/hgc/57d349d5.b23354d5.57d349d6.03cbb5c1/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fif%2FuPw0Q%2F%3Ff_no%3D11118",
    "image": "https://trvimg.r10s.jp/share/HOTEL/11118/11118.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
+  },
+  {
+   "id": 173065,
+   "name": "永平寺 親禅の宿 柏樹關",
+   "city": "永平寺町",
+   "area": "永平寺",
+   "region": "嶺北",
+   "rating": 4.7,
+   "reviews": 92,
+   "price": 26400,
+   "kind": null,
+   "pick": false,
+   "text": "「旅館と宿坊の中間」をコンセプトとし、快適な設備・サービスと本格的な坐禅など禅の世界が体験できます",
+   "features": [
+    "露天風呂",
+    "大浴場"
+   ],
+   "url": "https://hb.afl.rakuten.co.jp/hgc/57d349d5.b23354d5.57d349d6.03cbb5c1/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fif%2FuPw0Q%2F%3Ff_no%3D173065",
+   "image": "https://trvimg.r10s.jp/share/HOTEL/173065/173065.jpg",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": 109052,
+   "name": "扇屋",
+   "city": "大野市",
+   "area": "大野",
+   "region": "嶺北",
+   "rating": 4.05,
+   "reviews": 203,
+   "price": 5800,
+   "kind": null,
+   "pick": false,
+   "text": "武家屋敷跡の面影を残す静かな佇まい、心からお寛ぎ頂けるお宿",
+   "features": [
+    "大浴場"
+   ],
+   "url": "https://hb.afl.rakuten.co.jp/hgc/57d349d5.b23354d5.57d349d6.03cbb5c1/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fif%2FuPw0Q%2F%3Ff_no%3D109052",
+   "image": "https://trvimg.r10s.jp/share/HOTEL/109052/109052.jpg",
+   "checked": "2026-12-21"
   },
   {
    "id": 162866,
@@ -856,7 +891,7 @@
    "city": "小浜市",
    "area": "小浜",
    "region": "嶺南",
-   "rating": 4.72,
+   "rating": 4.71,
    "reviews": 90,
    "price": 6900,
    "kind": "一棟貸し",
@@ -868,27 +903,7 @@
    ],
    "url": "https://a.r10.to/hkxPUZ",
    "image": "https://trvimg.r10s.jp/share/HOTEL/162866/162866.jpg",
-   "checked": "2026-12-14"
-  },
-  {
-   "id": 173065,
-   "name": "永平寺 親禅の宿 柏樹關",
-   "city": "永平寺町",
-   "area": "永平寺",
-   "region": "嶺北",
-   "rating": 4.69,
-   "reviews": 91,
-   "price": 26400,
-   "kind": null,
-   "pick": false,
-   "text": "「旅館と宿坊の中間」をコンセプトとし、快適な設備・サービスと本格的な坐禅など禅の世界が体験できます",
-   "features": [
-    "露天風呂",
-    "大浴場"
-   ],
-   "url": "https://hb.afl.rakuten.co.jp/hgc/57d349d5.b23354d5.57d349d6.03cbb5c1/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fif%2FuPw0Q%2F%3Ff_no%3D173065",
-   "image": "https://trvimg.r10s.jp/share/HOTEL/173065/173065.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   {
    "id": 13544,
@@ -897,7 +912,7 @@
    "area": "越前市",
    "region": "嶺北",
    "rating": 4.32,
-   "reviews": 138,
+   "reviews": 141,
    "price": 6270,
    "kind": null,
    "pick": false,
@@ -908,7 +923,26 @@
    ],
    "url": "https://hb.afl.rakuten.co.jp/hgc/57d349d5.b23354d5.57d349d6.03cbb5c1/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fif%2FuPw0Q%2F%3Ff_no%3D13544",
    "image": "https://trvimg.r10s.jp/share/HOTEL/13544/13544.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
+  },
+  {
+   "id": 129548,
+   "name": "越前玉川温泉 料理旅館 秀竹",
+   "city": "越前町",
+   "area": "越前海岸",
+   "region": "嶺北",
+   "rating": 4.65,
+   "reviews": 88,
+   "price": 43980,
+   "kind": null,
+   "pick": false,
+   "text": "貸し切り風呂 越前海の幸。好評１万円プラン6月さざえ漁解禁 網元 いいとこほりだくさん対象施設",
+   "features": [
+    "温泉"
+   ],
+   "url": "https://hb.afl.rakuten.co.jp/hgc/57d349d5.b23354d5.57d349d6.03cbb5c1/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fif%2FuPw0Q%2F%3Ff_no%3D129548",
+   "image": "https://trvimg.r10s.jp/share/HOTEL/129548/129548.jpg",
+   "checked": "2026-12-21"
   },
   {
    "id": 128282,
@@ -916,8 +950,8 @@
    "city": "若狭町",
    "area": "若狭三方",
    "region": "嶺南",
-   "rating": 4.86,
-   "reviews": 74,
+   "rating": 4.75,
+   "reviews": 76,
    "price": 17500,
    "kind": null,
    "pick": false,
@@ -929,26 +963,7 @@
    ],
    "url": "https://hb.afl.rakuten.co.jp/hgc/57d349d5.b23354d5.57d349d6.03cbb5c1/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fif%2FuPw0Q%2F%3Ff_no%3D128282",
    "image": "https://trvimg.r10s.jp/share/HOTEL/128282/128282.jpg",
-   "checked": "2026-12-14"
-  },
-  {
-   "id": 129548,
-   "name": "越前玉川温泉 料理旅館 秀竹",
-   "city": "越前町",
-   "area": "越前海岸",
-   "region": "嶺北",
-   "rating": 4.66,
-   "reviews": 88,
-   "price": 43980,
-   "kind": null,
-   "pick": false,
-   "text": "貸し切り風呂 越前海の幸。好評１万円プラン6月さざえ漁解禁 網元 いいとこほりだくさん対象施設",
-   "features": [
-    "温泉"
-   ],
-   "url": "https://hb.afl.rakuten.co.jp/hgc/57d349d5.b23354d5.57d349d6.03cbb5c1/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fif%2FuPw0Q%2F%3Ff_no%3D129548",
-   "image": "https://trvimg.r10s.jp/share/HOTEL/129548/129548.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   {
    "id": 20451,
@@ -965,7 +980,7 @@
    "features": [],
    "url": "https://hb.afl.rakuten.co.jp/hgc/57d349d5.b23354d5.57d349d6.03cbb5c1/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fif%2FuPw0Q%2F%3Ff_no%3D20451",
    "image": "https://trvimg.r10s.jp/share/HOTEL/20451/20451.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   {
    "id": 138070,
@@ -982,45 +997,7 @@
    "features": [],
    "url": "https://hb.afl.rakuten.co.jp/hgc/57d349d5.b23354d5.57d349d6.03cbb5c1/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fif%2FuPw0Q%2F%3Ff_no%3D138070",
    "image": "https://trvimg.r10s.jp/share/HOTEL/138070/138070.jpg",
-   "checked": "2026-12-14"
-  },
-  {
-   "id": 109052,
-   "name": "扇屋",
-   "city": "大野市",
-   "area": "大野",
-   "region": "嶺北",
-   "rating": 3.96,
-   "reviews": 196,
-   "price": 5800,
-   "kind": null,
-   "pick": false,
-   "text": "武家屋敷跡の面影を残す静かな佇まい、心からお寛ぎ頂けるお宿",
-   "features": [
-    "大浴場"
-   ],
-   "url": "https://hb.afl.rakuten.co.jp/hgc/57d349d5.b23354d5.57d349d6.03cbb5c1/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fif%2FuPw0Q%2F%3Ff_no%3D109052",
-   "image": "https://trvimg.r10s.jp/share/HOTEL/109052/109052.jpg",
-   "checked": "2026-12-14"
-  },
-  {
-   "id": 73962,
-   "name": "若杉末広亭",
-   "city": "小浜市",
-   "area": "小浜",
-   "region": "嶺南",
-   "rating": 4.39,
-   "reviews": 108,
-   "price": 6050,
-   "kind": null,
-   "pick": false,
-   "text": "「心地よい空間と旨い魚でおもてなし」を心がけております",
-   "features": [
-    "大浴場"
-   ],
-   "url": "https://hb.afl.rakuten.co.jp/hgc/57d349d5.b23354d5.57d349d6.03cbb5c1/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fif%2FuPw0Q%2F%3Ff_no%3D73962",
-   "image": "https://trvimg.r10s.jp/share/HOTEL/73962/73962.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   {
    "id": 70192,
@@ -1028,8 +1005,8 @@
    "city": "越前町",
    "area": "越前海岸",
    "region": "嶺北",
-   "rating": 4,
-   "reviews": 177,
+   "rating": 4.03,
+   "reviews": 178,
    "price": 3850,
    "kind": null,
    "pick": false,
@@ -1040,7 +1017,26 @@
    ],
    "url": "https://hb.afl.rakuten.co.jp/hgc/57d349d5.b23354d5.57d349d6.03cbb5c1/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fif%2FuPw0Q%2F%3Ff_no%3D70192",
    "image": "https://trvimg.r10s.jp/share/HOTEL/70192/70192.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
+  },
+  {
+   "id": 73962,
+   "name": "若杉末広亭",
+   "city": "小浜市",
+   "area": "小浜",
+   "region": "嶺南",
+   "rating": 4.38,
+   "reviews": 108,
+   "price": 6050,
+   "kind": null,
+   "pick": false,
+   "text": "「心地よい空間と旨い魚でおもてなし」を心がけております",
+   "features": [
+    "大浴場"
+   ],
+   "url": "https://hb.afl.rakuten.co.jp/hgc/57d349d5.b23354d5.57d349d6.03cbb5c1/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fif%2FuPw0Q%2F%3Ff_no%3D73962",
+   "image": "https://trvimg.r10s.jp/share/HOTEL/73962/73962.jpg",
+   "checked": "2026-12-21"
   },
   {
    "id": 9480,
@@ -1048,8 +1044,8 @@
    "city": "小浜市",
    "area": "小浜",
    "region": "嶺南",
-   "rating": 3.63,
-   "reviews": 300,
+   "rating": 3.64,
+   "reviews": 301,
    "price": 5800,
    "kind": null,
    "pick": false,
@@ -1057,7 +1053,7 @@
    "features": [],
    "url": "https://hb.afl.rakuten.co.jp/hgc/57d349d5.b23354d5.57d349d6.03cbb5c1/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fif%2FuPw0Q%2F%3Ff_no%3D9480",
    "image": "https://trvimg.r10s.jp/share/HOTEL/9480/9480.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   {
    "id": 14456,
@@ -1074,7 +1070,7 @@
    "features": [],
    "url": "https://hb.afl.rakuten.co.jp/hgc/57d349d5.b23354d5.57d349d6.03cbb5c1/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fif%2FuPw0Q%2F%3Ff_no%3D14456",
    "image": "https://trvimg.r10s.jp/share/HOTEL/14456/14456.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   {
    "id": 75186,
@@ -1083,7 +1079,7 @@
    "area": "小浜",
    "region": "嶺南",
    "rating": 3.89,
-   "reviews": 167,
+   "reviews": 168,
    "price": 6380,
    "kind": null,
    "pick": false,
@@ -1093,26 +1089,7 @@
    ],
    "url": "https://hb.afl.rakuten.co.jp/hgc/57d349d5.b23354d5.57d349d6.03cbb5c1/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fif%2FuPw0Q%2F%3Ff_no%3D75186",
    "image": "https://trvimg.r10s.jp/share/HOTEL/75186/75186.jpg",
-   "checked": "2026-12-14"
-  },
-  {
-   "id": 75295,
-   "name": "旅館 本家",
-   "city": "越前町",
-   "area": "越前海岸",
-   "region": "嶺北",
-   "rating": 4.56,
-   "reviews": 69,
-   "price": 38500,
-   "kind": null,
-   "pick": false,
-   "text": "越前蟹と日本海を一望できる温泉の宿",
-   "features": [
-    "温泉"
-   ],
-   "url": "https://hb.afl.rakuten.co.jp/hgc/57d349d5.b23354d5.57d349d6.03cbb5c1/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fif%2FuPw0Q%2F%3Ff_no%3D75295",
-   "image": "https://trvimg.r10s.jp/share/HOTEL/75295/75295.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   {
    "id": 31936,
@@ -1120,8 +1097,8 @@
    "city": "越前町",
    "area": "越前海岸",
    "region": "嶺北",
-   "rating": 4.42,
-   "reviews": 80,
+   "rating": 4.46,
+   "reviews": 81,
    "price": 45500,
    "kind": null,
    "pick": false,
@@ -1132,7 +1109,26 @@
    ],
    "url": "https://hb.afl.rakuten.co.jp/hgc/57d349d5.b23354d5.57d349d6.03cbb5c1/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fif%2FuPw0Q%2F%3Ff_no%3D31936",
    "image": "https://trvimg.r10s.jp/share/HOTEL/31936/31936.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
+  },
+  {
+   "id": 75295,
+   "name": "旅館 本家",
+   "city": "越前町",
+   "area": "越前海岸",
+   "region": "嶺北",
+   "rating": 4.5,
+   "reviews": 69,
+   "price": 38500,
+   "kind": null,
+   "pick": false,
+   "text": "越前蟹と日本海を一望できる温泉の宿",
+   "features": [
+    "温泉"
+   ],
+   "url": "https://hb.afl.rakuten.co.jp/hgc/57d349d5.b23354d5.57d349d6.03cbb5c1/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fif%2FuPw0Q%2F%3Ff_no%3D75295",
+   "image": "https://trvimg.r10s.jp/share/HOTEL/75295/75295.jpg",
+   "checked": "2026-12-21"
   },
   {
    "id": 188438,
@@ -1149,7 +1145,7 @@
    "features": [],
    "url": "https://hb.afl.rakuten.co.jp/hgc/57d349d5.b23354d5.57d349d6.03cbb5c1/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fif%2FuPw0Q%2F%3Ff_no%3D188438",
    "image": "https://trvimg.r10s.jp/share/HOTEL/188438/188438.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   {
    "id": 146835,
@@ -1159,14 +1155,14 @@
    "region": "嶺南",
    "rating": 4.86,
    "reviews": 45,
-   "price": 6200,
+   "price": 7500,
    "kind": null,
    "pick": false,
    "text": "海辺の宿として注目度ＵＰ 美しいビーチがすぐ目の前 「海の見える特別室」で別荘感覚でお過ごし下さい",
    "features": [],
    "url": "https://hb.afl.rakuten.co.jp/hgc/57d349d5.b23354d5.57d349d6.03cbb5c1/?pc=https%3A%2F%2Fimg.travel.rakuten.co.jp%2Fimage%2Ftr%2Fapi%2Fif%2FuPw0Q%2F%3Ff_no%3D146835",
    "image": "https://trvimg.r10s.jp/share/HOTEL/146835/146835.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   {
    "id": 16207,
@@ -1174,9 +1170,9 @@
    "city": "あわら市",
    "area": "あわら・三国",
    "region": "嶺北",
-   "rating": 4.62,
-   "reviews": 2660,
-   "price": 21120,
+   "rating": 4.61,
+   "reviews": 2674,
+   "price": 20240,
    "kind": null,
    "pick": true,
    "text": "ラウンジ飲料は無料！5階天上のSPAは眺望随一 全33室庭園露天風呂付客室や和洋室タイプなど色々♪",
@@ -1188,7 +1184,7 @@
    ],
    "url": "https://a.r10.to/hgU7sQ",
    "image": "https://trvimg.r10s.jp/share/HOTEL/16207/16207.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   {
    "id": 189079,
@@ -1197,7 +1193,7 @@
    "area": "福井市",
    "region": "嶺北",
    "rating": 4.47,
-   "reviews": 436,
+   "reviews": 444,
    "price": 6534,
    "kind": null,
    "pick": true,
@@ -1208,7 +1204,7 @@
    ],
    "url": "https://a.r10.to/hP1fCD",
    "image": "https://trvimg.r10s.jp/share/HOTEL/189079/189079.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   {
    "id": 198434,
@@ -1227,7 +1223,7 @@
    ],
    "url": "https://a.r10.to/hPZJgI",
    "image": "https://trvimg.r10s.jp/share/HOTEL/198434/198434.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   {
    "id": 196274,
@@ -1249,7 +1245,7 @@
    ],
    "url": "https://a.r10.to/hYJVC3",
    "image": "https://trvimg.r10s.jp/share/HOTEL/196274/196274.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   {
    "id": 193225,
@@ -1271,7 +1267,7 @@
    ],
    "url": "https://a.r10.to/h5WGUM",
    "image": "https://trvimg.r10s.jp/share/HOTEL/193225/193225.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   {
    "id": 187307,
@@ -1291,7 +1287,7 @@
    ],
    "url": "https://a.r10.to/hY32UJ",
    "image": "https://trvimg.r10s.jp/share/HOTEL/187307/187307.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   {
    "id": 197363,
@@ -1314,7 +1310,7 @@
    ],
    "url": "https://a.r10.to/hPcfFw",
    "image": "https://trvimg.r10s.jp/share/HOTEL/197363/197363.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   {
    "id": 84608,
@@ -1333,7 +1329,7 @@
    ],
    "url": "https://a.r10.to/h5896l",
    "image": "https://trvimg.r10s.jp/share/HOTEL/84608/84608.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   {
    "id": 184031,
@@ -1341,8 +1337,8 @@
    "city": "福井市",
    "area": "福井市",
    "region": "嶺北",
-   "rating": 3.68,
-   "reviews": 439,
+   "rating": 3.66,
+   "reviews": 442,
    "price": 880,
    "kind": "グランピング",
    "pick": true,
@@ -1354,7 +1350,7 @@
    ],
    "url": "https://a.r10.to/hFJehJ",
    "image": "https://trvimg.r10s.jp/share/HOTEL/184031/184031.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   {
    "id": 171513,
@@ -1374,7 +1370,7 @@
    ],
    "url": "https://a.r10.to/hYqFQV",
    "image": "https://trvimg.r10s.jp/share/HOTEL/171513/171513.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   {
    "id": 188004,
@@ -1393,7 +1389,7 @@
    ],
    "url": "https://a.r10.to/hYh4po",
    "image": "https://trvimg.r10s.jp/share/HOTEL/188004/188004.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   },
   {
    "id": 198624,
@@ -1401,8 +1397,8 @@
    "city": "永平寺町",
    "area": "永平寺",
    "region": "嶺北",
-   "rating": 4.92,
-   "reviews": 13,
+   "rating": 4.93,
+   "reviews": 14,
    "price": 10000,
    "kind": "一棟貸し",
    "pick": true,
@@ -1412,7 +1408,7 @@
    ],
    "url": "https://a.r10.to/h5wVJs",
    "image": "https://trvimg.r10s.jp/share/HOTEL/198624/198624.jpg",
-   "checked": "2026-12-14"
+   "checked": "2026-12-21"
   }
  ]
 }
