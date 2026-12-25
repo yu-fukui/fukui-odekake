@@ -170,6 +170,19 @@ if (SKIP_API) {
     // 毎日走るはずのもの（2026-10-08：情報集めの起動を cron-job.org だけにしたので、止まった日に気づけるように）
     const 毎日 = { "neta-collect.yml": "朝の情報集め", "threads-compose.yml": "翌日ぶんの作成" };
     const 警告 = [];
+    // 翌日ぶんの作成を手動だけにしている県（福井。2026-12-08 代表「B」・12-25 代表「手書きを続ける」）は、
+    // 作成の「失敗・まだ走っていない」を出さず、そのかわり翌日のキューに手書きが入っていないときに出す
+    let 使う = {};
+    try { 使う = JSON.parse(fs.readFileSync("region.json", "utf8")).使う || {}; } catch {}
+    if (使う["作成は手動だけ"]) {
+      delete 毎日["threads-compose.yml"];
+      const 最低 = Number(使う["手書きの最低本数"] || 1);
+      const 時 = Number(new Date().toLocaleString("en-US", { timeZone: "Asia/Tokyo", hour: "numeric", hour12: false }));
+      const 本数 = snapshot.明日のキュー?.本数;
+      if (時 >= 18 && typeof 本数 === "number" && 本数 < 最低) {
+        警告.push(`明日（${snapshot.明日のキュー.対象日}）のキューが ${本数} 本です（${最低} 本より少ない）。作成は手動だけなので、手書きの投稿を入れてください`);
+      }
+    }
     for (const w of snapshot.ワークフロー) {
       if (毎日[w.ファイル] && w.今日走ったか === true && w.判定 === "失敗") 警告.push(`${毎日[w.ファイル]}（${w.ファイル}）が今日失敗しています。${w.最後の失敗?.理由 ? "理由：" + JSON.stringify(w.最後の失敗.理由).slice(0, 200) : "Actions のログを確かめてください"}`);
       // 情報集めは月・水・金だけ（2026-10-08 代表、10-28「週3にして」）。ほかの曜日は「まだ走っていない」を出さない（2026-10-24 運用部・石川）
