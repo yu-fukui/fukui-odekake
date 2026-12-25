@@ -179,8 +179,8 @@ if (SKIP_API) {
       const 最低 = Number(使う["手書きの最低本数"] || 1);
       const 時 = Number(new Date().toLocaleString("en-US", { timeZone: "Asia/Tokyo", hour: "numeric", hour12: false }));
       const 本数 = snapshot.明日のキュー?.本数;
-      if (時 >= 18 && typeof 本数 === "number" && 本数 < 最低) {
-        警告.push(`明日（${snapshot.明日のキュー.対象日}）のキューが ${本数} 本です（${最低} 本より少ない）。作成は手動だけなので、手書きの投稿を入れてください`);
+      if (時 >= 22 && typeof 本数 === "number" && 本数 < 最低) {
+        警告.push(`明日（${snapshot.明日のキュー.対象日}）のキューが ${本数} 本です（${最低} 本より少ない）。作成は手動だけなので、手書きの投稿を入れてください`);  // 手書きは毎晩20時45分ごろに入るので、22時より前は見ない（2026-12-26 統括）
       }
     }
     for (const w of snapshot.ワークフロー) {
