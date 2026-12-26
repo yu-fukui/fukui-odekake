@@ -175,7 +175,8 @@ if (SKIP_API) {
     let 使う = {};
     try { 使う = JSON.parse(fs.readFileSync("region.json", "utf8")).使う || {}; } catch {}
     if (使う["作成は手動だけ"]) {
-      delete 毎日["threads-compose.yml"];
+      // 「AI なし」で毎晩作成を走らせる県（2026-12-26 統括）は、作成の失敗・まだ走っていないも見る
+      if (!使う["作成はAIなし"]) delete 毎日["threads-compose.yml"];
       const 最低 = Number(使う["手書きの最低本数"] || 1);
       const 時 = Number(new Date().toLocaleString("en-US", { timeZone: "Asia/Tokyo", hour: "numeric", hour12: false }));
       const 本数 = snapshot.明日のキュー?.本数;
