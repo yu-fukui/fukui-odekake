@@ -198,6 +198,11 @@ if (SKIP_API) {
       if (毎日[w.ファイル] && w.今日走ったか !== true) 警告.push(`${毎日[w.ファイル]}（${w.ファイル}）が今日まだ走っていません。cron-job.org の起動を確かめてください`);
       if (w.ファイル === "threads-post.yml" && (w["24時間の実行"] ?? 0) === 0) 警告.push("予約投稿（threads-post.yml）が24時間走っていません。cron-job.org の起動を確かめてください");
     }
+    // キューの検査（scripts/キューの検査.py。health-snapshot.yml で先に走らせる。2026-12-26 統括）
+    try {
+      const 検査 = JSON.parse(fs.readFileSync("state/キューの検査.json", "utf8"));
+      for (const r of 検査.引っかかり || []) 警告.push(`キューの検査：${String(r.scheduled_at).slice(0, 16).replace("T", " ")}（${r.id}）${r.先頭} … ${r.理由}`);
+    } catch {}
     if (警告.length) {
       snapshot.状態 = "要確認";
       snapshot.警告 = 警告;
