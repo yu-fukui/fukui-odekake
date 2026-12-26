@@ -8,13 +8,15 @@ name: 状態をまとめる
 on:
   # 翌日ぶんの作成が終わったら、成功でも失敗でも走る
   workflow_run:
-    workflows: ["Threads 翌日ぶんを作成"]
+    # 予約投稿（cron-job.org で10分ごと）のあとにも起動し、22時10分台の1回だけ調べる（下の if）。
+    # 福井の手書きは20時45分ごろに入るので、そのあとに翌日のキューを見るため（2026-12-26 統括）。
+    # GitHub の schedule はこのリポジトリでは 12/3 から動いていないため、こちらで起こす
+    workflows: ["Threads 翌日ぶんを作成", "Threads 予約投稿"]
     types: [completed]
   repository_dispatch:
     types: [health-snapshot]
   schedule:
     - cron: "30 11 * * *"   # 20:30 JST（保険。GitHub の schedule は遅れることがある）
-    - cron: "15 13 * * *"   # 22:15 JST（福井の手書きは20時45分ごろに入るので、そのあとに翌日のキューを見る。2026-12-26 統括）
   workflow_dispatch:
 
 permissions:
@@ -28,6 +30,7 @@ concurrency:
 
 jobs:
   snapshot:
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.name != 'Threads 予約投稿' || contains(github.event.workflow_run.created_at, 'T13:1') }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
