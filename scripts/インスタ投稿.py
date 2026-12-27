@@ -9,6 +9,7 @@
 posts/ig-queue.jsonl の1行：
   {"id": "ig-...", "scheduled_at": "2026-10-23T18:00:00+09:00", "video_url": "https://...mp4", "caption": "..."}
   画像1枚なら video_url の代わりに "image_url": "https://...jpg"
+  リールの表紙を決めるときは "cover_url": "https://...jpg"（2026-12-27）
   別のアカウントに出すときは "account": "yu._.fukui"（下の ほかのアカウント にある名前だけ。2026-12-18）
 
 環境変数: IG_USER_ID・IG_ACCESS_TOKEN（Secrets）、DRY_RUN=true なら出さない
@@ -75,8 +76,9 @@ def 出す(item: dict, uid: str) -> dict:
         c = 呼ぶ("POST", f"{uid}/media", image_url=item["image_url"], caption=item.get("caption", ""))
     else:
         try:
+            extra = {"cover_url": item["cover_url"]} if item.get("cover_url") else {}
             c = 呼ぶ("POST", f"{uid}/media", media_type="REELS", video_url=item["video_url"],
-                    caption=item.get("caption", ""), share_to_feed="true")
+                    caption=item.get("caption", ""), share_to_feed="true", **extra)
         except RuntimeError as e:
             raise RuntimeError(f"入れ物を作るところで失敗: {e}") from None
     cid = c["id"]
