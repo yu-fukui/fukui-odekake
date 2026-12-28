@@ -47,7 +47,10 @@ def 呼ぶ(method: str, path: str, **params) -> dict:
             err = json.load(e).get("error", {})
         except Exception:  # noqa: BLE001
             err = {}
-        文 = f"{err.get('code', e.code)} {str(err.get('message', ''))[:200]}".replace(key, "＊＊＊")
+        # 「-1 Fatal」だけでは原因が分からないので、くわしい番号と説明も残す（2026-12-28）
+        くわしく = " ".join(f"{k}={str(err[k])[:200]}" for k in ("error_subcode", "is_transient", "error_user_title", "error_user_msg")
+                         if err.get(k) not in (None, ""))
+        文 = f"{err.get('code', e.code)} {str(err.get('message', ''))[:200]} {くわしく}".strip().replace(key, "＊＊＊")
         raise RuntimeError(文) from None
 
 
