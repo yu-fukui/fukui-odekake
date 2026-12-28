@@ -47,9 +47,12 @@ jobs:
           pgs = sorted({t for g in dbg.get("granular_scopes") or [] if str(g.get("scope", "")).startswith("pages_") for t in g.get("target_ids") or []})
           print("鍵に入っているページの数:", len(pgs))
           for t in pgs:
-              pg = get(t, fields="name,instagram_business_account{id,username}")
+              pg = get(t, fields="name,instagram_business_account{id,username},connected_instagram_account{id,username}")
               ig = pg.get("instagram_business_account") or {}
-              print("鍵のページ:", pg.get("name") or pg.get("error"), "→ インスタ:", ig.get("username") or "（つながっていない）")
+              c2 = pg.get("connected_instagram_account") or {}
+              print("鍵のページ:", pg.get("name") or pg.get("error"), "→ インスタ（ビジネス）:", ig.get("username") or "（つながっていない）",
+                    "／インスタ（ページの設定）:", c2.get("username") or "（つながっていない）", "／読み取り:", pg.get("error") or "できた")
+          print("鍵の種類:", dbg.get("type"), "／有効:", dbg.get("is_valid"), "／期限:", dbg.get("expires_at") or "なし")
           for g in dbg.get("granular_scopes") or []:
               if g.get("scope") == "instagram_content_publish":
                   for t in g.get("target_ids") or []:
