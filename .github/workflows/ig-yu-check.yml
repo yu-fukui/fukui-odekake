@@ -42,15 +42,14 @@ jobs:
               ig = pg.get("instagram_business_account") or {}
               print("ページ:", pg.get("name"), "→ インスタ:", ig.get("username") or "（つながっていない）")
               if ig.get("id"): names[ig["id"]] = ig.get("username")
-          # 鍵の持ち主がシステムユーザーのときは me/accounts が読めないので、割り当てられたページから見る（2026-12-28）
-          asp = get("me/assigned_pages", fields="name,tasks,instagram_business_account{id,username}", limit=100)
-          if "error" in asp:
-              print("割り当てられたページ: 読めない（", asp["error"], "）")
-          for pg in asp.get("data", []):
-              ig = pg.get("instagram_business_account") or {}
-              print("割り当てられたページ:", pg.get("name"), "→ インスタ:", ig.get("username") or "（つながっていない）", "／できること:", ",".join(pg.get("tasks") or []))
-              if ig.get("id"): names[ig["id"]] = ig.get("username")
           dbg = get("debug_token", input_token=key).get("data") or {}
+          # 鍵の持ち主の me/accounts が読めないので、鍵に入っているページから見る（2026-12-28）
+          pgs = sorted({t for g in dbg.get("granular_scopes") or [] if str(g.get("scope", "")).startswith("pages_") for t in g.get("target_ids") or []})
+          print("鍵に入っているページの数:", len(pgs))
+          for t in pgs:
+              pg = get(t, fields="name,instagram_business_account{id,username}")
+              ig = pg.get("instagram_business_account") or {}
+              print("鍵のページ:", pg.get("name") or pg.get("error"), "→ インスタ:", ig.get("username") or "（つながっていない）")
           for g in dbg.get("granular_scopes") or []:
               if g.get("scope") == "instagram_content_publish":
                   for t in g.get("target_ids") or []:
