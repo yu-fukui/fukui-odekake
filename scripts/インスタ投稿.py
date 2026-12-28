@@ -81,6 +81,8 @@ def 出す(item: dict, uid: str) -> dict:
     else:
         try:
             extra = {"cover_url": item["cover_url"]} if item.get("cover_url") else {}
+            if item.get("thumb_offset") is not None:  # 表紙の画像の代わりに、動画の何ミリ秒目を表紙にするか
+                extra["thumb_offset"] = str(item["thumb_offset"])
             if item.get("ai"):
                 extra["is_ai_generated"] = "true"
             c = 呼ぶ("POST", f"{uid}/media", media_type="REELS", video_url=item["video_url"],
