@@ -81,6 +81,9 @@ def 出す(item: dict, uid: str) -> dict:
     else:
         try:
             extra = {"cover_url": item["cover_url"]} if item.get("cover_url") else {}
+            # 本物に見えるAI動画はインスタの決まりで「AI作成」の印が要る（2026-12-27）
+            if item.get("is_ai_generated"):
+                extra["is_ai_generated"] = "true"
             if item.get("thumb_offset") is not None:  # 表紙の画像の代わりに、動画の何ミリ秒目を表紙にするか
                 extra["thumb_offset"] = str(item["thumb_offset"])
             if item.get("ai"):
