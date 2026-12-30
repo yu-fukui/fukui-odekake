@@ -5,7 +5,7 @@
 返信先は投稿の URL（https://www.threads.com/@ユーザー名/post/コード）で渡す。
 API で返信するには投稿の ID が要るので、次の順で探す:
   1. キーワード検索（KEYWORD を渡したとき）の結果から、同じ URL の投稿を探す
-  2. そのユーザーの公開投稿（profile_posts）から、同じ URL の投稿を探す
+  2. 自分の投稿の一覧（自分のアカウントの投稿に返信するとき）と、そのユーザーの公開投稿（profile_posts）から、同じ URL の投稿を探す
   3. URL のコードを数字に直したもの（Instagram と同じ並び）を試す
 同じ返信を2回出さないように、出したら state/ほかへの返信.jsonl に残す。
 
@@ -53,6 +53,15 @@ def 探す(client: ThreadsClient, url: str, コード: str, 人: str) -> str | N
             print(f"キーワード検索では見つかりません（{len(r.get('data', []))}件）")
         except ThreadsAPIError as e:
             print(f"キーワード検索が使えません: {e}")
+    # 自分のアカウントの投稿（Museや手で出したもの）なら、自分の一覧から探す（2026-12-31）
+    try:
+        r = client._request("GET", "me/threads", {"fields": "id,permalink", "limit": 50})
+        for p in r.get("data", []):
+            if 同じ投稿か(p.get("permalink", ""), コード):
+                print(f"自分の投稿の一覧で見つけました: {p['id']}")
+                return p["id"]
+    except ThreadsAPIError as e:
+        print(f"自分の投稿の一覧が使えません: {e}")
     try:
         r = client._request("GET", "profile_posts", {"username": 人, "fields": "id,permalink", "limit": 50})
         for p in r.get("data", []):
