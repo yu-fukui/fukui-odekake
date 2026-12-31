@@ -2,7 +2,7 @@ import importlib.util
 import json
 import tempfile
 import unittest
-from datetime import date
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -53,13 +53,19 @@ class インスタの引用(unittest.TestCase):
 
 
 class AI活用の案(unittest.TestCase):
+    # id の月日から出る時刻を作るので、決まった日付（1231）だと、その日の夜を過ぎると「出る時刻を過ぎた」になって落ちる
+    # （2026-12-31 20:20 JST から落ちた）。いつ走らせても先の日になるよう、3日後の月日で id を作る
+    先 = (datetime.now(timezone(timedelta(hours=9))) + timedelta(days=3)).strftime("%m%d")
+    A = f"ai-A-{先}-2030"
+    A2 = f"ai-A-{先}-2031"
+
     def _yu(self, d: Path) -> None:
         (d / "posts").mkdir()
         (d / "scripts").mkdir()
         (d / "posts" / "queue.jsonl").write_text("# yu\n", encoding="utf-8")
         (d / "scripts" / "AI活用の投稿.py").write_text(
             "def 検査(文):\n    return ['金額'] if '$' in 文 else []\n", encoding="utf-8")
-        行 = [{"id": "ai-A-1231-2030", "アカウント": "A", "scheduled_at": "2099-12-31T20:30:00+09:00", "text": "本文A", "材料": ["直した"]},
+        行 = [{"id": self.A, "アカウント": "A", "scheduled_at": "2099-12-31T20:30:00+09:00", "text": "本文A", "材料": ["直した"]},
               {"id": "ai-B-1231-1210", "アカウント": "B", "scheduled_at": "2099-12-31T12:10:00+09:00", "text": "本文B"},
               {"id": "ai-A-0101-2030", "アカウント": "A", "scheduled_at": "2000-01-01T20:30:00+09:00", "text": "古い"}]
         (d / "posts" / "AI活用の案.jsonl").write_text("".join(json.dumps(x, ensure_ascii=False) + "\n" for x in 行), encoding="utf-8")
@@ -69,7 +75,7 @@ class AI活用の案(unittest.TestCase):
             d = Path(t)
             self._yu(d)
             出 = 判断.AI活用の案を読む(d)
-            self.assertEqual([x["id"] for x in 出], ["ai-A-1231-2030"])
+            self.assertEqual([x["id"] for x in 出], [self.A])
             self.assertEqual(出[0]["返事"], "本文A")
 
     def test_出すで直した本文をqueueに入れ検査で止める(self):
@@ -77,12 +83,12 @@ class AI活用の案(unittest.TestCase):
             d = Path(t)
             self._yu(d)
             済み = 判断.AI活用を入れる([
-                {"id": "ai-A-1231-2030", "出どころ": "yu（AI活用）", "種類": "AI活用の案", "答え": "出す", "返事": "直した本文"},
-                {"id": "ai-A-1231-2031", "出どころ": "yu（AI活用）", "種類": "AI活用の案", "答え": "出す", "返事": "$5 かかった"},
+                {"id": self.A, "出どころ": "yu（AI活用）", "種類": "AI活用の案", "答え": "出す", "返事": "直した本文"},
+                {"id": self.A2, "出どころ": "yu（AI活用）", "種類": "AI活用の案", "答え": "出す", "返事": "$5 かかった"},
             ], d)
-            self.assertEqual(済み, ["ai-A-1231-2030"])
+            self.assertEqual(済み, [self.A])
             行 = [json.loads(l) for l in (d / "posts" / "queue.jsonl").read_text(encoding="utf-8").splitlines() if l.startswith("{")]
-            self.assertEqual(行[0]["id"], "p-ai-A-1231-2030")
+            self.assertEqual(行[0]["id"], f"p-{self.A}")
             self.assertEqual(行[0]["text"], "直した本文")
             self.assertEqual(判断.AI活用の案を読む(d), [])
 
